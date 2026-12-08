@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abdurakhim Vohidov — английский язык</title>
+<meta name="description" content="Английский язык с Abdurakhim Vohidov: курсы для детей, подростков и взрослых, разговорный клуб. Индивидуальный подход, 7+ лет опыта, 100+ учеников.">
+<meta name="theme-color" content="#0b0a09">
+<meta property="og:title" content="Abdurakhim Vohidov — английский язык">
+<meta property="og:description" content="Курсы английского для детей и взрослых. Запишитесь на пробное занятие.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;
+--bg:#0b0a09;--bg2:#100e0c;--card:rgba(255,248,230,.035);--card2:rgba(255,248,230,.06);--line:rgba(255,236,200,.09);--line2:rgba(212,168,75,.35);
+--gold:#d9ad55;--gold-hi:#f3d58e;--gold-lo:#9c7425;--tx:#f5f0e6;--mut:#a7a093;
+--r:20px;--ease:cubic-bezier(.22,1,.36,1);--spring:cubic-bezier(.34,1.56,.64,1)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:90px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+::selection{background:var(--gold);color:#1a1405}
+.w{max-width:1200px;margin:0 auto;padding:0 clamp(18px,4vw,32px)}
+h1,h2{font-family:'Playfair Display',Georgia,serif;line-height:1.08;margin:0;letter-spacing:-.01em;font-weight:700}
+h2{font-size:clamp(32px,4.6vw,54px);margin-bottom:16px}
+h3{margin:0 0 6px;font-size:18px;font-weight:700;letter-spacing:-.01em}
+.gt{background:linear-gradient(100deg,var(--gold-lo),var(--gold-hi) 35%,var(--gold) 55%,var(--gold-hi) 75%,var(--gold-lo));background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+.eb{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px;padding:7px 14px;border:1px solid var(--line2);border-radius:99px;background:rgba(212,168,75,.06)}
+.eb::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(217,173,85,.6);animation:ping 2.4s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 8px rgba(217,173,85,0)}100%{box-shadow:0 0 0 0 rgba(217,173,85,0)}}
+.mut{color:var(--mut)}
+section{padding:clamp(70px,10vw,120px) 0;position:relative}
+.sh{max-width:640px;margin-bottom:44px}
+
+/* background */
+.bg{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.bg i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;animation:drift 22s var(--ease) infinite alternate}
+.bg i:nth-child(1){width:46vw;height:46vw;background:#3b2a0c;top:-12vw;right:-10vw}
+.bg i:nth-child(2){width:34vw;height:34vw;background:#22170a;bottom:-10vw;left:-8vw;animation-delay:-8s}
+.bg i:nth-child(3){width:24vw;height:24vw;background:#2a1d3d;top:40%;left:40%;opacity:.25;animation-delay:-14s}
+@keyframes drift{to{transform:translate(-6vw,8vh) scale(1.15)}}
+.bg::after{content:"";position:absolute;inset:0;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.grid-bg{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 40%,#000 0,transparent 75%);mask-image:radial-gradient(ellipse 70% 60% at 50% 40%,#000 0,transparent 75%);opacity:.5}
+
+/* progress */
+.prog{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--gold-lo),var(--gold-hi));z-index:60}
+
+/* buttons */
+.btn{--bx:0px;--by:0px;position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(180deg,var(--gold-hi),var(--gold) 60%,#c4953d);color:#1a1405;font:700 15px/1 Manrope,sans-serif;padding:17px 28px;border-radius:99px;border:0;cursor:pointer;overflow:hidden;transform:translate(var(--bx),var(--by));transition:transform .35s var(--ease),box-shadow .35s;box-shadow:0 10px 30px -10px rgba(217,173,85,.55),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s var(--ease)}
+.btn:hover::after{transform:translateX(120%)}
+.btn:hover{box-shadow:0 16px 40px -10px rgba(217,173,85,.75),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn svg{width:18px;height:18px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.ghost{background:rgba(255,255,255,.03);color:var(--tx);border:1px solid var(--line2);box-shadow:none;backdrop-filter:blur(8px)}
+.ghost:hover{background:rgba(212,168,75,.1);box-shadow:none}
+.ghost::after{display:none}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:background .4s,border-color .4s,backdrop-filter .4s;border-bottom:1px solid transparent}
+header.sc{background:rgba(11,10,9,.72);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px;transition:height .4s var(--ease)}
+header.sc .nav{height:66px}
+.logo{display:flex;align-items:center;gap:12px;font-family:'Playfair Display',serif;font-weight:700;font-size:19px;line-height:1.05}
+.logo small{display:block;color:var(--mut);font:600 11px Manrope,sans-serif;letter-spacing:.2em;text-transform:uppercase;margin-top:3px}
+.mark{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(140deg,var(--gold-hi),var(--gold-lo));color:#1a1405;font:700 20px 'Playfair Display',serif;box-shadow:0 6px 20px -6px rgba(217,173,85,.6)}
+nav.menu{display:flex;gap:4px;font-size:14px;font-weight:600;padding:5px;border:1px solid var(--line);border-radius:99px;background:rgba(255,255,255,.025)}
+nav.menu a{padding:8px 16px;border-radius:99px;color:var(--mut);transition:color .25s,background .25s}
+nav.menu a:hover,nav.menu a.on{color:var(--tx);background:rgba(212,168,75,.12)}
+.hd-r{display:flex;align-items:center;gap:10px}
+.hd-r .btn{padding:13px 22px;font-size:14px}
+.burger{display:none;width:46px;height:46px;border-radius:12px;border:1px solid var(--line2);background:rgba(255,255,255,.03);cursor:pointer;position:relative}
+.burger span{position:absolute;left:13px;right:13px;height:2px;background:var(--tx);border-radius:2px;transition:transform .4s var(--ease),opacity .3s}
+.burger span:nth-child(1){top:16px}.burger span:nth-child(2){top:22px}.burger span:nth-child(3){top:28px}
+.open .burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.open .burger span:nth-child(2){opacity:0}
+.open .burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.drawer{position:fixed;inset:0;z-index:45;background:rgba(11,10,9,.96);backdrop-filter:blur(20px);display:flex;flex-direction:column;justify-content:center;padding:100px 28px 40px;gap:6px;clip-path:circle(0 at calc(100% - 45px) 45px);transition:clip-path .7s var(--ease);visibility:hidden}
+.open .drawer{clip-path:circle(150% at calc(100% - 45px) 45px);visibility:visible}
+.drawer a{font:700 clamp(30px,8vw,44px)/1.25 'Playfair Display',serif;opacity:0;transform:translateY(20px);transition:opacity .5s,transform .5s var(--ease)}
+.drawer a:hover{color:var(--gold)}
+.open .drawer a{opacity:1;transform:none}
+.open .drawer a:nth-child(2){transition-delay:.05s}.open .drawer a:nth-child(3){transition-delay:.1s}.open .drawer a:nth-child(4){transition-delay:.15s}.open .drawer a:nth-child(5){transition-delay:.2s}.open .drawer a:nth-child(6){transition-delay:.25s}
+.drawer .btn{margin-top:24px;align-self:flex-start;font-family:Manrope,sans-serif;font-size:16px}
+
+/* hero */
+.hero{padding:calc(130px + env(safe-area-inset-top,0px)) 0 80px;min-height:min(100svh,980px);display:flex;align-items:center}
+.hg{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(30px,5vw,70px);align-items:center}
+h1{font-size:clamp(44px,6.8vw,86px)}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+h1 .ln>span{display:inline-block;transform:translateY(110%);animation:up 1.1s var(--ease) forwards}
+h1 .ln:nth-child(2)>span{animation-delay:.12s}h1 .ln:nth-child(3)>span{animation-delay:.24s}
+h1 em{font-style:italic}
+@keyframes up{to{transform:none}}
+.fi{opacity:0;transform:translateY(24px);animation:fin 1s var(--ease) forwards}
+@keyframes fin{to{opacity:1;transform:none}}
+.lead{font-size:clamp(17px,1.6vw,19px);max-width:480px;margin:26px 0 32px;color:#cfc8ba}
+.lead b{color:var(--tx);font-weight:600}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.soc{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.soc a{display:inline-flex;align-items:center;gap:9px;padding:11px 18px 11px 12px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.03);font-weight:600;font-size:14px;transition:transform .35s var(--spring),border-color .3s,background .3s}
+.soc a:hover{transform:translateY(-3px);border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent)}
+.soc .dot{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#fff}
+.soc .dot svg{width:15px;height:15px}
+.tel{display:inline-flex;align-items:center;gap:10px;margin-top:26px;font-size:clamp(22px,2.4vw,28px);font-weight:700;letter-spacing:-.01em;transition:color .3s}
+.tel:hover{color:var(--gold)}
+.tel small{display:block;font-size:13px;font-weight:500;color:var(--mut);letter-spacing:0}
+.live{width:10px;height:10px;border-radius:50%;background:#3ccf6e;box-shadow:0 0 0 0 rgba(60,207,110,.6);animation:ping2 2s infinite;flex:none}
+@keyframes ping2{70%{box-shadow:0 0 0 10px rgba(60,207,110,0)}100%{box-shadow:0 0 0 0 rgba(60,207,110,0)}}
+
+.ph{position:relative;aspect-ratio:678/811;max-width:520px;justify-self:end;width:100%;perspective:1200px}
+.ph .frame{position:absolute;inset:0;border-radius:200px 200px 28px 28px;overflow:hidden;transform-style:preserve-3d;transition:transform .6s var(--ease);box-shadow:0 40px 100px -30px rgba(0,0,0,.9),0 0 0 1px var(--line2)}
+.ph .frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:zoomin 2.2s var(--ease) forwards}
+@keyframes zoomin{to{transform:scale(1)}}
+.ph .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(11,10,9,.65)),radial-gradient(circle at var(--mx,70%) var(--my,20%),rgba(255,220,150,.18),transparent 40%)}
+.ph .ring{position:absolute;inset:-18px;border-radius:220px 220px 40px 40px;border:1px solid var(--line2);opacity:.55}
+.ph .ring2{inset:-36px;opacity:.2;border-style:dashed}
+.ph .orbit{position:absolute;inset:-36px;border-radius:50%;pointer-events:none}
+.badge{position:absolute;z-index:3;display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:18px;background:rgba(20,18,15,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line2);box-shadow:0 20px 40px -15px rgba(0,0,0,.8);animation:float 6s ease-in-out infinite}
+.badge b{font-size:22px;line-height:1;font-weight:800}
+.badge small{display:block;font-size:12px;color:var(--mut);line-height:1.3}
+.b1{left:-34px;bottom:18%}
+.b2{right:-18px;top:16%;animation-delay:-3s}
+.b3{left:-10px;top:8%;animation-delay:-1.5s;padding:10px 16px;font-weight:700;font-size:15px;border-radius:18px 18px 18px 4px}
+.b3 .typ{color:var(--gold-hi);min-width:1ch;display:inline-block}
+.b3 .typ::after{content:"|";margin-left:2px;animation:blink 1s steps(1) infinite;color:var(--gold)}
+@keyframes blink{50%{opacity:0}}
+.stars{color:var(--gold);letter-spacing:2px;font-size:13px}
+.bic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(140deg,var(--gold-hi),var(--gold-lo));color:#1a1405;flex:none}
+.bic svg{width:20px;height:20px}
+@keyframes float{50%{transform:translateY(-12px)}}
+.scroll-hint{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);width:26px;height:42px;border:1.5px solid var(--line2);border-radius:99px}
+.scroll-hint::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:4px;background:var(--gold);animation:wheel 1.8s var(--ease) infinite}
+@keyframes wheel{0%{opacity:0;transform:translateY(-4px)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+
+/* marquee */
+.mq{border-block:1px solid var(--line);padding:22px 0;overflow:hidden;background:rgba(255,255,255,.015);-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.mq-t{display:flex;width:max-content;animation:mq 38s linear infinite}
+.mq:hover .mq-t{animation-play-state:paused}
+.mq span{font:italic 600 clamp(24px,3vw,36px) 'Playfair Display',serif;padding:0 28px;display:flex;align-items:center;gap:56px;white-space:nowrap;color:#e9e1cf}
+.mq span::after{content:"✦";font-style:normal;font-size:.6em;color:var(--gold)}
+.mq span:nth-child(even){color:transparent;-webkit-text-stroke:1px rgba(217,173,85,.7)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.rv-s{opacity:0;transform:scale(.92);transition:opacity 1s var(--ease),transform 1.1s var(--ease);transition-delay:var(--d,0s)}
+.rv-s.in{opacity:1;transform:none}
+
+/* method */
+.two{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.ck{list-style:none;padding:0;margin:26px 0 34px;display:grid;gap:12px}
+.ck li{display:flex;align-items:center;gap:14px;font-weight:600;font-size:15px}
+.ck li i{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:rgba(212,168,75,.12);border:1px solid var(--line2);color:var(--gold);flex:none}
+.ck li i svg{width:15px;height:15px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.c,.spot{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;overflow:hidden;isolation:isolate;transition:transform .5s var(--ease),border-color .4s}
+.spot::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .4s;background:radial-gradient(380px circle at var(--x,50%) var(--y,50%),rgba(217,173,85,.16),transparent 45%)}
+.spot:hover::before{opacity:1}
+.spot:hover{border-color:var(--line2)}
+.c:nth-child(2),.c:nth-child(4){transform:translateY(32px)}
+.c.rv.in:nth-child(2),.c.rv.in:nth-child(4){transform:translateY(32px)}
+.c p{margin:0;font-size:14px;color:var(--mut)}
+.ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;margin-bottom:22px;background:linear-gradient(145deg,rgba(243,213,142,.18),rgba(156,116,37,.08));border:1px solid var(--line2);color:var(--gold-hi);transition:transform .5s var(--spring)}
+.ico svg{width:24px;height:24px}
+.spot:hover .ico{transform:rotate(-8deg) scale(1.08)}
+.c .num{position:absolute;right:22px;top:18px;font:italic 700 46px 'Playfair Display',serif;color:rgba(217,173,85,.09);line-height:1}
+
+/* courses */
+.crs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cr{--k:#d9ad55;position:relative;border-radius:24px;padding:12px 12px 24px;display:flex;flex-direction:column;background:linear-gradient(180deg,color-mix(in srgb,var(--k) 12%,transparent),rgba(255,255,255,.02) 50%);border:1px solid color-mix(in srgb,var(--k) 30%,transparent);transform-style:preserve-3d;transition:transform .5s var(--ease),box-shadow .5s,border-color .4s;will-change:transform}
+.cr:hover{box-shadow:0 30px 60px -25px color-mix(in srgb,var(--k) 55%,transparent);border-color:color-mix(in srgb,var(--k) 65%,transparent)}
+.cr .pic{position:relative;height:210px;border-radius:16px;overflow:hidden;background:radial-gradient(circle at 50% 110%,color-mix(in srgb,var(--k) 55%,transparent),transparent 65%),color-mix(in srgb,var(--k) 18%,#0e0d0b);display:flex;justify-content:center;align-items:flex-end}
+.cr .pic img{height:94%;width:auto;-webkit-mask-image:linear-gradient(180deg,#000 75%,transparent),radial-gradient(ellipse 60% 80% at 50% 50%,#000 55%,transparent 72%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,#000 75%,transparent),radial-gradient(ellipse 60% 80% at 50% 50%,#000 55%,transparent 72%);mask-composite:intersect;transition:transform .7s var(--ease)}
+.cr:hover .pic img{transform:scale(1.06) translateY(-4px)}
+.cr .pic .sp{height:62%;align-self:center;mix-blend-mode:screen;-webkit-mask-image:radial-gradient(circle at 50% 50%,#000 45%,transparent 70%);mask-image:radial-gradient(circle at 50% 50%,#000 45%,transparent 70%);animation:float 5s ease-in-out infinite}
+.cr .tag{position:absolute;top:12px;left:12px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:99px;background:rgba(11,10,9,.65);backdrop-filter:blur(8px);border:1px solid color-mix(in srgb,var(--k) 50%,transparent);color:color-mix(in srgb,var(--k) 60%,#fff)}
+.cr .body{padding:20px 10px 0;display:flex;flex-direction:column;flex:1}
+.cr h3{font:700 23px 'Playfair Display',serif;margin-bottom:8px}
+.cr h3 small{display:block;font:600 13px Manrope,sans-serif;color:color-mix(in srgb,var(--k) 55%,#fff);margin-top:2px}
+.cr p{font-size:14px;color:var(--mut);margin:0 0 16px}
+.cr ul{list-style:none;padding:0;margin:0 0 22px;font-size:14px;flex:1;display:grid;gap:7px}
+.cr li{padding-left:22px;position:relative}
+.cr li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:4px;background:color-mix(in srgb,var(--k) 25%,transparent);border:1px solid var(--k)}
+.cr .more{display:flex;align-items:center;justify-content:space-between;padding:13px 16px 13px 20px;border-radius:99px;background:var(--k);color:#fff;font-size:14px;font-weight:700;transition:gap .3s,filter .3s}
+.cr .more i{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;transition:transform .4s var(--spring)}
+.cr .more i svg{width:14px;height:14px}
+.cr .more:hover i{transform:rotate(-45deg)}
+.cr .more:hover{filter:brightness(1.1)}
+.cr.gold .more{color:#1a1405}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative;counter-reset:s}
+.steps::before{content:"";position:absolute;top:46px;left:12%;right:12%;height:1px;background:linear-gradient(90deg,transparent,var(--line2),transparent)}
+.stp{text-align:center;padding:0 10px}
+.stp .n{width:92px;height:92px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:1px solid var(--line2);font:italic 700 36px 'Playfair Display',serif;color:var(--gold-hi);position:relative;box-shadow:0 0 0 8px var(--bg)}
+.stp .n::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px dashed rgba(217,173,85,.3);animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stp p{color:var(--mut);font-size:15px;margin:0 auto;max-width:280px}
+
+/* perks bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.bento .spot{grid-column:span 2;padding:30px}
+.bento .spot.wide{grid-column:span 3}
+.bento .spot p{margin:0;color:var(--mut);font-size:15px}
+.bento .spot h3{font-size:20px}
+.bento .wide.hl{background:linear-gradient(135deg,rgba(217,173,85,.16),rgba(255,255,255,.02) 60%);border-color:var(--line2)}
+
+/* quote + stats */
+.qt{display:grid;grid-template-columns:1.3fr 1fr;border-radius:32px;overflow:hidden;border:1px solid var(--line2);position:relative;background:linear-gradient(125deg,#3d2d0e,#7a5c1f 50%,#b48a36);isolation:isolate}
+.qt::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(600px circle at 20% 0,rgba(255,230,170,.35),transparent 50%);mix-blend-mode:overlay}
+.qt::after{content:"“";position:absolute;left:24px;top:-50px;font:700 280px/1 'Playfair Display',serif;color:rgba(255,240,200,.12);z-index:-1}
+.qq{padding:clamp(32px,5vw,60px)}
+.qq p{font:600 clamp(22px,2.6vw,32px)/1.3 'Playfair Display',serif;margin:0;color:#fff8e8}
+.qq .sig{display:flex;align-items:center;gap:14px;margin-top:28px}
+.qq .sig img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid rgba(255,240,200,.5)}
+.qq .sig b{display:block;font-size:16px}
+.qq .sig span{font-size:13px;opacity:.75}
+.st{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:clamp(24px,4vw,44px);align-content:center;background:rgba(11,10,9,.35);backdrop-filter:blur(6px)}
+.st div{background:rgba(11,10,9,.6);border:1px solid rgba(255,240,200,.12);border-radius:20px;padding:22px 16px;text-align:center;font-size:13px;color:#d7cfbf}
+.st b{display:block;font:700 clamp(34px,4vw,48px)/1.1 'Playfair Display',serif;color:var(--gold-hi);margin-bottom:4px}
+.st .full{grid-column:span 2}
+
+.go{text-align:center;max-width:760px;margin:0 auto}
+.go h2{font-size:clamp(38px,6vw,72px)}
+.go p{font-size:18px;margin:0 0 32px}
+
+/* contacts */
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,60px);align-items:start}
+.cts{display:grid;gap:12px;margin-top:30px}
+.ct{display:flex;gap:16px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:18px;padding:16px 20px;transition:transform .4s var(--ease),border-color .3s,background .3s}
+.ct:hover{transform:translateX(6px);border-color:var(--c,var(--line2));background:color-mix(in srgb,var(--c,#d9ad55) 8%,transparent)}
+.ct .dot{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--c,var(--gold));color:#fff;flex:none}
+.ct .dot svg{width:22px;height:22px}
+.ct b{display:block;font-size:15px}
+.ct span{color:var(--mut);font-size:14px;word-break:break-all}
+.ct .arr{margin-left:auto;color:var(--mut);transition:transform .3s,color .3s;flex:none}
+.ct .arr svg{width:18px;height:18px}
+.ct:hover .arr{transform:rotate(-45deg);color:var(--tx)}
+form{position:relative;background:linear-gradient(180deg,rgba(255,248,230,.06),rgba(255,248,230,.02));border:1px solid var(--line2);border-radius:28px;padding:clamp(24px,4vw,40px);box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+form h3{font:700 28px 'Playfair Display',serif;margin-bottom:6px}
+form>p{margin:0 0 22px;font-size:14px}
+.fl{position:relative;margin-top:14px}
+.fl input,.fl textarea{width:100%;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:14px;padding:24px 16px 10px;color:var(--tx);font:inherit;font-size:15px;transition:border-color .3s,box-shadow .3s,background .3s}
+.fl textarea{min-height:110px;resize:vertical}
+.fl label{position:absolute;left:17px;top:17px;font-size:15px;color:var(--mut);pointer-events:none;transition:all .25s var(--ease)}
+.fl input:focus,.fl textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 4px rgba(217,173,85,.14);background:rgba(0,0,0,.5)}
+.fl input:focus+label,.fl input:not(:placeholder-shown)+label,.fl textarea:focus+label,.fl textarea:not(:placeholder-shown)+label{top:7px;font-size:11px;color:var(--gold);letter-spacing:.06em;text-transform:uppercase;font-weight:700}
+.fl .err{display:none;font-size:12px;color:#ff8a7a;margin:6px 4px 0}
+.fl.bad input{border-color:#ff8a7a}.fl.bad .err{display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;padding:9px 15px;border-radius:99px;border:1px solid var(--line);font-size:13px;font-weight:600;color:var(--mut);transition:all .25s}
+.chips input:checked+span{background:var(--gold);color:#1a1405;border-color:var(--gold)}
+.chips input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+form .btn{width:100%;margin-top:22px}
+#ok{margin:14px 0 0;font-size:14px;color:var(--gold-hi);min-height:20px;text-align:center}
+.priv{font-size:12px;color:#7d776c;text-align:center;margin-top:8px}
+
+footer{border-top:1px solid var(--line);padding:40px 0 calc(30px + env(safe-area-inset-bottom,0px));font-size:14px;color:var(--mut)}
+footer .w{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.big{font:700 clamp(54px,13vw,180px)/.9 'Playfair Display',serif;text-align:center;letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1px rgba(217,173,85,.22);padding:30px 0 0;user-select:none;white-space:nowrap;overflow:hidden}
+.totop{width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;transition:transform .3s,background .3s}
+.totop:hover{transform:translateY(-3px);background:rgba(212,168,75,.12)}
+.totop svg{width:18px;height:18px}
+
+/* floating whatsapp */
+.fab{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:40;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.6);transform:scale(0);transition:transform .5s var(--spring)}
+.fab.on{transform:scale(1)}
+.fab svg{width:28px;height:28px}
+.fab::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:ripple 2.2s infinite}
+@keyframes ripple{to{transform:scale(1.6);opacity:0}}
+
+@media(max-width:1080px){nav.menu{display:none}.burger{display:block}.hd-r .btn{display:none}}
+@media(max-width:960px){
+.hg,.two,.cg,.qt{grid-template-columns:1fr}
+.ph{justify-self:center;max-width:440px;margin-top:30px}
+.crs{grid-template-columns:1fr 1fr}
+.bento .spot,.bento .spot.wide{grid-column:span 3}
+.bento .spot:last-child{grid-column:span 6}
+.hero{min-height:auto}
+.scroll-hint{display:none}}
+@media(max-width:640px){
+.cards,.crs,.steps{grid-template-columns:1fr}
+.c:nth-child(2),.c:nth-child(4),.c.rv.in:nth-child(2),.c.rv.in:nth-child(4){transform:none}
+.bento .spot,.bento .spot.wide,.bento .spot:last-child{grid-column:span 6}
+.steps::before{display:none}
+.b1{left:-6px}.b2{right:-6px}.b3{left:6px;top:4%}
+.ph .ring2{display:none}
+.cr .pic{height:240px}
+.st .full{grid-column:span 2}
+.hero{padding-top:calc(110px + env(safe-area-inset-top,0px))}
+.cta-row .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+.rv,.rv-s,.fi,h1 .ln>span{opacity:1!important;transform:none!important}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="prog" id="prog" aria-hidden="true"></div>
+
+<header id="hd"><div class="w nav">
+<a class="logo" href="#top" aria-label="Abdurakhim Vohidov — на главную"><span class="mark">A</span><span>Abdurakhim<small>Vohidov · English</small></span></a>
+<nav class="menu" aria-label="Разделы"><a href="#method">Методика</a><a href="#courses">Курсы</a><a href="#steps">Как начать</a><a href="#perks">Преимущества</a><a href="#contacts">Контакты</a></nav>
+<div class="hd-r"><a class="btn mag" href="#contacts">Пробный урок</a><button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button></div>
+</div></header>
+<div class="drawer" id="drawer" aria-label="Меню">
+<a href="#method">Методика</a><a href="#courses">Курсы</a><a href="#steps">Как начать</a><a href="#perks">Преимущества</a><a href="#contacts">Контакты</a>
+<a class="btn" href="#contacts">Записаться на пробный урок</a>
+</div>
+
+<main id="top">
+<section class="hero" id="about"><div class="grid-bg" aria-hidden="true"></div><div class="w hg">
+<div>
+<div class="eb fi" style="animation-delay:.05s">Английский язык · онлайн и офлайн</div>
+<h1><span class="ln"><span>Учитесь</span></span><span class="ln"><span>английскому у</span></span><span class="ln"><span><em class="gt">профессионала</em></span></span></h1>
+<p class="lead fi" style="animation-delay:.5s"><b>Abdurakhim Vohidov Abdusalomovich</b> — ваш проводник в мир уверенного английского. Говорите свободно уже с первых занятий.</p>
+<div class="cta-row fi" style="animation-delay:.65s">
+<a class="btn mag" href="#contacts">Записаться на пробный урок <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="btn ghost mag" href="#courses">Смотреть курсы</a>
+</div>
+<div class="soc fi" style="animation-delay:.8s">
+<a href="https://wa.me/79188987206" target="_blank" rel="noopener" style="--c:#25d366"><span class="dot">{{WA}}</span>WhatsApp</a>
+<a href="https://t.me/DreamEng_Tj" target="_blank" rel="noopener" style="--c:#2aa3e0"><span class="dot">{{TG}}</span>Telegram</a>
+<a href="{{MAXURL}}" style="--c:#6b4cf0"><span class="dot">{{MAXI}}</span>MAX</a>
+</div>
+<a class="tel fi" style="animation-delay:.95s" href="tel:+79188987206"><span class="live" aria-hidden="true"></span><span>+7 918 898 72 06<small>На связи — быстрый ответ в мессенджерах</small></span></a>
+</div>
+<div class="ph fi" style="animation-delay:.2s" id="ph">
+<div class="ring" aria-hidden="true"></div><div class="ring ring2" aria-hidden="true"></div>
+<div class="frame" id="frame"><img src="data:image/webp;base64,{{IMG0}}" alt="Abdurakhim Vohidov — преподаватель английского языка" width="678" height="811" fetchpriority="high"></div>
+<div class="badge b3" aria-hidden="true"><span class="typ" id="typ"></span></div>
+<div class="badge b2"><span class="bic">{{I_CAP}}</span><div><b>7+</b><small>лет<br>преподавания</small></div></div>
+<div class="badge b1"><div><b>5.0</b></div><div><span class="stars" aria-label="Рейтинг 5 из 5">★★★★★</span><small>100+ учеников</small></div></div>
+</div>
+</div><a class="scroll-hint" href="#method" aria-label="Листать вниз"></a></section>
+
+<div class="mq" aria-hidden="true"><div class="mq-t">
+<span>Speaking</span><span>Grammar</span><span>Vocabulary</span><span>Listening</span><span>Pronunciation</span><span>Confidence</span><span>Speaking</span><span>Grammar</span><span>Vocabulary</span><span>Listening</span><span>Pronunciation</span><span>Confidence</span>
+</div></div>
+
+<section id="method"><div class="w two">
+<div>
+<div class="eb rv">Методика</div>
+<h2 class="rv" style="--d:.08s">Современный подход к&nbsp;<em class="gt" style="font-style:italic">обучению</em></h2>
+<p class="mut rv" style="--d:.16s;max-width:440px;font-size:17px">Сочетаю классические методы и современные технологии, чтобы каждый урок был эффективным и интересным.</p>
+<ul class="ck">
+<li class="rv" style="--d:.2s"><i>{{I_CHECK}}</i>Коммуникативная методика</li>
+<li class="rv" style="--d:.26s"><i>{{I_CHECK}}</i>Индивидуальная программа</li>
+<li class="rv" style="--d:.32s"><i>{{I_CHECK}}</i>Практика с первого занятия</li>
+<li class="rv" style="--d:.38s"><i>{{I_CHECK}}</i>Фокус на результат</li>
+</ul>
+<a class="btn mag rv" style="--d:.44s" href="#contacts">Обсудить цели обучения <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+<div class="cards">
+<div class="c spot rv"><span class="num">01</span><div class="ico">{{I_CAP}}</div><h3>Опыт преподавания</h3><p>Более 7 лет успешной практики с учениками разного возраста и уровня.</p></div>
+<div class="c spot rv" style="--d:.1s"><span class="num">02</span><div class="ico">{{I_DIPLOMA}}</div><h3>Образование</h3><p>Высшее педагогическое образование и международные сертификаты.</p></div>
+<div class="c spot rv" style="--d:.2s"><span class="num">03</span><div class="ico">{{I_TROPHY}}</div><h3>Результаты</h3><p>100+ учеников достигли своих целей в английском языке.</p></div>
+<div class="c spot rv" style="--d:.3s"><span class="num">04</span><div class="ico">{{I_HAND}}</div><h3>Поддержка</h3><p>Всегда на связи: помощь и мотивация на каждом этапе.</p></div>
+</div></div></section>
+
+<section id="courses" style="padding-top:20px"><div class="w">
+<div class="sh"><div class="eb rv">Курсы</div><h2 class="rv" style="--d:.08s">Курсы для детей <span class="gt" style="font-style:italic">и взрослых</span></h2><p class="mut rv" style="--d:.16s;font-size:17px">Выберите программу под свой возраст и цель — подберём уровень на пробном занятии.</p></div>
+<div class="crs">
+<article class="cr tilt rv" style="--k:#7b5cf0"><div class="pic"><span class="tag">6–12 лет</span><img src="data:image/webp;base64,{{IMG1}}" alt="" loading="lazy"></div><div class="body"><h3>Kids<small>Для детей 6–12 лет</small></h3><p>Английский через игры, песни и увлекательные задания.</p><ul><li>Игровая форма обучения</li><li>Развитие словарного запаса</li><li>Подготовка к школе</li><li>Разговорные навыки</li></ul><a class="more" href="#contacts" data-course="Kids (6–12 лет)">Записаться <i>{{I_ARR}}</i></a></div></article>
+<article class="cr tilt rv" style="--k:#2fae66;--d:.1s"><div class="pic"><span class="tag">13–17 лет</span><img src="data:image/webp;base64,{{IMG2}}" alt="" loading="lazy"></div><div class="body"><h3>Teens<small>Для подростков 13–17 лет</small></h3><p>Уверенный английский для учёбы, общения и будущей карьеры.</p><ul><li>Грамматика без скуки</li><li>Разговорная практика</li><li>Подготовка к экзаменам</li><li>Проекты и дискуссии</li></ul><a class="more" href="#contacts" data-course="Teens (13–17 лет)">Записаться <i>{{I_ARR}}</i></a></div></article>
+<article class="cr tilt rv" style="--k:#3d82d0;--d:.2s"><div class="pic"><span class="tag">18+</span><img src="data:image/webp;base64,{{IMG3}}" alt="" loading="lazy"></div><div class="body"><h3>Adults<small>Для взрослых 18+</small></h3><p>Английский для работы, путешествий и личного развития.</p><ul><li>Деловой английский</li><li>Разговорная практика</li><li>Преодоление языкового барьера</li><li>Гибкий график</li></ul><a class="more" href="#contacts" data-course="Adults (18+)">Записаться <i>{{I_ARR}}</i></a></div></article>
+<article class="cr gold tilt rv" style="--k:#d9a23a;--d:.3s"><div class="pic"><span class="tag">Все уровни</span><img class="sp" src="data:image/webp;base64,{{IMG4}}" alt="" loading="lazy"></div><div class="body"><h3>Speaking Club<small>Разговорный клуб</small></h3><p>Разговорный клуб для практики и уверенности.</p><ul><li>Живое общение</li><li>Интересные темы</li><li>Новые знакомства</li><li>Поддержка и обратная связь</li></ul><a class="more" href="#contacts" data-course="Speaking Club">Записаться <i>{{I_ARR}}</i></a></div></article>
+</div></div></section>
+
+<section id="steps" style="padding-top:20px"><div class="w">
+<div class="sh" style="text-align:center;margin-inline:auto"><div class="eb rv">Как начать</div><h2 class="rv" style="--d:.08s">Три шага <span class="gt" style="font-style:italic">до первого урока</span></h2></div>
+<div class="steps">
+<div class="stp rv"><div class="n">1</div><h3>Оставьте заявку</h3><p>Напишите в WhatsApp, Telegram или заполните форму на сайте.</p></div>
+<div class="stp rv" style="--d:.15s"><div class="n">2</div><h3>Пробное занятие</h3><p>Познакомимся, определим ваш уровень и цели обучения.</p></div>
+<div class="stp rv" style="--d:.3s"><div class="n">3</div><h3>Ваша программа</h3><p>Составлю план занятий и удобный график — и начинаем!</p></div>
+</div></div></section>
+
+<section id="perks" style="padding-top:20px"><div class="w">
+<div class="sh"><div class="eb rv">Почему со мной?</div><h2 class="rv" style="--d:.08s">Ваши <span class="gt" style="font-style:italic">преимущества</span></h2></div>
+<div class="bento">
+<div class="spot wide hl rv"><div class="ico">{{I_TARGET}}</div><h3>Индивидуальный подход</h3><p>Программа под ваши цели и уровень — без шаблонов и лишней теории.</p></div>
+<div class="spot wide rv" style="--d:.1s"><div class="ico">{{I_CAL}}</div><h3>Гибкий график</h3><p>Удобное время для занятий — подстроимся под вашу учёбу или работу.</p></div>
+<div class="spot rv"><div class="ico">{{I_CHART}}</div><h3>Реальный прогресс</h3><p>Видимые результаты уже через несколько недель.</p></div>
+<div class="spot rv" style="--d:.1s"><div class="ico">{{I_CHAT}}</div><h3>Поддержка 24/7</h3><p>Помощь и мотивация всегда рядом.</p></div>
+<div class="spot rv" style="--d:.2s"><div class="ico">{{I_TROPHY}}</div><h3>Достижение целей</h3><p>Подготовка к экзаменам, собеседованиям и путешествиям.</p></div>
+</div></div></section>
+
+<section id="reviews" style="padding-top:20px"><div class="w">
+<div class="qt rv-s">
+<div class="qq"><p>«Моя цель — не просто научить английскому, а дать уверенность использовать его в реальной жизни.»</p>
+<div class="sig"><img src="data:image/webp;base64,{{AVA}}" alt="" loading="lazy"><div><b>Abdurakhim Vohidov</b><span>Преподаватель английского языка</span></div></div></div>
+<div class="st"><div><b><span class="cnt" data-to="100">0</span>+</b>довольных учеников</div><div><b><span class="cnt" data-to="7">0</span>+</b>лет опыта</div><div class="full"><b><span class="cnt" data-to="98">0</span>%</b>успешных результатов</div></div>
+</div></div></section>
+
+<section style="padding-top:20px"><div class="w go">
+<h2 class="rv">Готовы <em class="gt">начать?</em></h2>
+<p class="mut rv" style="--d:.1s">Запишитесь на пробное занятие и сделайте первый шаг к своим целям!</p>
+<a class="btn mag rv" style="--d:.2s" href="#contacts">Записаться сейчас <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div></section>
+
+<section id="contacts"><div class="w cg">
+<div>
+<div class="eb rv">Контакты</div>
+<h2 class="rv" style="--d:.08s">Свяжитесь <span class="gt" style="font-style:italic">со мной</span></h2>
+<p class="mut rv" style="--d:.16s;font-size:17px">Выберите удобный способ связи или оставьте заявку — отвечу быстро!</p>
+<div class="cts">
+<a class="ct rv" style="--c:#25d366" href="https://wa.me/79188987206" target="_blank" rel="noopener"><span class="dot">{{WA}}</span><div><b>WhatsApp</b><span>+7 918 898 72 06</span></div><span class="arr">{{I_ARR}}</span></a>
+<a class="ct rv" style="--c:#2aa3e0;--d:.08s" href="https://t.me/DreamEng_Tj" target="_blank" rel="noopener"><span class="dot">{{TG}}</span><div><b>Telegram</b><span>@DreamEng_Tj</span></div><span class="arr">{{I_ARR}}</span></a>
+<a class="ct rv" style="--c:#6b4cf0;--d:.16s" href="{{MAXURL}}"><span class="dot">{{MAXI}}</span><div><b>MAX</b><span>+7 918 898 72 06</span></div><span class="arr">{{I_ARR}}</span></a>
+<a class="ct rv" style="--c:#c4953d;--d:.24s" href="mailto:rahimjonvohidov88@gmail.com"><span class="dot">{{I_MAIL}}</span><div><b>Почта</b><span>rahimjonvohidov88@gmail.com</span></div><span class="arr">{{I_ARR}}</span></a>
+</div>
+</div>
+<form id="f" class="rv-s" novalidate>
+<h3>Оставьте заявку</h3>
+<p class="mut">Заявка откроется в WhatsApp — останется нажать «Отправить».</p>
+<div class="fl"><input id="n" name="name" required placeholder=" " autocomplete="name"><label for="n">Ваше имя</label><div class="err">Введите имя</div></div>
+<div class="fl"><input id="p" name="phone" type="tel" inputmode="tel" required placeholder=" " autocomplete="tel"><label for="p">Ваш телефон</label><div class="err">Введите номер телефона</div></div>
+<div class="chips" role="group" aria-label="Курс">
+<label><input type="radio" name="course" value="Kids (6–12 лет)"><span>Kids</span></label>
+<label><input type="radio" name="course" value="Teens (13–17 лет)"><span>Teens</span></label>
+<label><input type="radio" name="course" value="Adults (18+)"><span>Adults</span></label>
+<label><input type="radio" name="course" value="Speaking Club"><span>Speaking Club</span></label>
+</div>
+<div class="fl"><textarea id="m" name="msg" placeholder=" "></textarea><label for="m">Ваши цели и уровень</label></div>
+<button class="btn" type="submit">Отправить заявку <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+<div id="ok" role="status" aria-live="polite"></div>
+</form>
+</div></section>
+</main>
+
+<footer>
+<div class="big" aria-hidden="true">Let's speak</div>
+<div class="w"><span>© 2026 Abdurakhim Vohidov. Все права защищены.</span><span>Создано с заботой о вашем успехе</span><a class="totop" href="#top" aria-label="Наверх"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</footer>
+
+<a class="fab" id="fab" href="https://wa.me/79188987206" target="_blank" rel="noopener" aria-label="Написать в WhatsApp">{{WA}}</a>
+
+<script>
+(function(){
+var d=document,W=window,RM=W.matchMedia('(prefers-reduced-motion: reduce)').matches,FINE=W.matchMedia('(pointer:fine)').matches;
+var hd=d.getElementById('hd'),prog=d.getElementById('prog'),fab=d.getElementById('fab');
+/* header + progress + fab */
+function onScroll(){var y=W.scrollY,h=d.documentElement.scrollHeight-innerHeight;
+hd.classList.toggle('sc',y>20);prog.style.transform='scaleX('+(h>0?y/h:0)+')';fab.classList.toggle('on',y>innerHeight*.8);}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* burger */
+var b=d.getElementById('burger');
+function setMenu(o){d.body.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Закрыть меню':'Открыть меню');d.body.style.overflow=o?'hidden':'';}
+b.addEventListener('click',function(){setMenu(!d.body.classList.contains('open'))});
+d.querySelectorAll('#drawer a').forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+/* reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+d.querySelectorAll('.rv,.rv-s').forEach(function(el){io.observe(el)});
+/* active nav */
+var links=d.querySelectorAll('nav.menu a');
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+d.querySelectorAll('section[id]').forEach(function(s){so.observe(s)});
+/* counters */
+var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;co.unobserve(e.target);var el=e.target,to=+el.dataset.to,t0=null,dur=RM?1:1800;
+function st(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1);el.textContent=Math.round(to*(1-Math.pow(1-p,4)));if(p<1)requestAnimationFrame(st)}requestAnimationFrame(st)})},{threshold:.6});
+d.querySelectorAll('.cnt').forEach(function(el){co.observe(el)});
+/* typing greeting */
+var words=['Hello!','How are you?','Let\'s speak!','Nice to meet you!','You can do it!'],ty=d.getElementById('typ'),wi=0,ci=0,del=false;
+function type(){var w=words[wi];if(RM){ty.textContent=w;wi=(wi+1)%words.length;return setTimeout(type,2500)}
+ty.textContent=w.slice(0,ci);if(!del&&ci<w.length){ci++;setTimeout(type,80)}else if(!del){del=true;setTimeout(type,1700)}else if(ci>0){ci--;setTimeout(type,40)}else{del=false;wi=(wi+1)%words.length;setTimeout(type,300)}}
+setTimeout(type,1400);
+if(!RM&&FINE){
+/* spotlight */
+d.querySelectorAll('.spot').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')})});
+/* tilt */
+d.querySelectorAll('.tilt').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transition='transform .15s, box-shadow .5s, border-color .4s, opacity 1s';c.style.transform='perspective(900px) rotateY('+x*8+'deg) rotateX('+(-y*8)+'deg) translateY(-6px)'});
+c.addEventListener('pointerleave',function(){c.style.transition='';c.style.transform=''})});
+/* magnetic buttons */
+d.querySelectorAll('.mag').forEach(function(m){m.addEventListener('pointermove',function(e){var r=m.getBoundingClientRect();m.style.setProperty('--bx',(e.clientX-r.left-r.width/2)*.18+'px');m.style.setProperty('--by',(e.clientY-r.top-r.height/2)*.3+'px')});
+m.addEventListener('pointerleave',function(){m.style.setProperty('--bx','0px');m.style.setProperty('--by','0px')})});
+/* photo 3d */
+var ph=d.getElementById('ph'),fr=d.getElementById('frame');
+ph.addEventListener('pointermove',function(e){var r=ph.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;fr.style.transform='rotateY('+(x-.5)*10+'deg) rotateX('+(.5-y)*10+'deg)';fr.style.setProperty('--mx',x*100+'%');fr.style.setProperty('--my',y*100+'%')});
+ph.addEventListener('pointerleave',function(){fr.style.transform=''});
+}
+/* course buttons preselect course */
+var f=d.getElementById('f');
+d.querySelectorAll('[data-course]').forEach(function(a){a.addEventListener('click',function(){var r=f.querySelector('input[value="'+a.dataset.course+'"]');if(r)r.checked=true})});
+/* form */
+f.addEventListener('submit',function(e){e.preventDefault();
+var n=f.elements.name,p=f.elements.phone,ok=true;
+[n,p].forEach(function(i){var bad=p===i?i.value.replace(/\D/g,'').length<7:!i.value.trim();i.parentNode.classList.toggle('bad',bad);if(bad&&ok){i.focus();ok=false}});
+if(!ok)return;
+var c=(f.querySelector('input[name=course]:checked')||{}).value;
+var t='Здравствуйте! Заявка на урок английского\nИмя: '+n.value.trim()+'\nТелефон: '+p.value.trim()+(c?'\nКурс: '+c:'')+(f.elements.msg.value.trim()?'\nЗапрос: '+f.elements.msg.value.trim():'');
+d.getElementById('ok').textContent='✓ Открываю WhatsApp — нажмите «Отправить» в чате.';
+W.open('https://wa.me/79188987206?text='+encodeURIComponent(t),'_blank','noopener');
+});
+f.querySelectorAll('input').forEach(function(i){i.addEventListener('input',function(){i.parentNode.classList.remove('bad')})});
+})();
+</script>
+</body>
+</html>
